@@ -1,3 +1,6 @@
+
+# (still under development)  
+
 # Private Personal Journal
 
 A private Laravel-powered publishing platform for personal essays, notes, reflections, and ideas. Users must register and activate their accounts before accessing journal content.
